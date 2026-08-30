@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixOra - Contact Us</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800">
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-house-chimney"></i>
+          <i class="fa-solid fa-wrench tool-icon"></i>
+        </div>
+        <span class="logo-text">Fix<span class="highlight">Ora</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item">Home</a></li>
+        <li><a href="services.html" class="nav-item">Services</a></li>
+        <li><a href="index.html#how-it-works" class="nav-item">How It Works</a></li>
+        <li><a href="contact.html" class="nav-item active">Contact Us</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="btn btn-login">Login</a>
+        <a href="#" class="btn btn-register">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contact Us Section -->
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <h1 class="text-3xl font-bold text-slate-900">Contact Us</h1>
+        <p class="text-slate-500 text-xs mt-1">Get in touch with FixOra support team</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <!-- Details Cards -->
+        <div class="space-y-4">
+          <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <i class="fa-solid fa-phone text-blue-600 text-lg mt-1"></i>
+            <div>
+              <h4 class="font-bold text-xs">Call Support</h4>
+              <p class="text-[11px] text-slate-500">+92 300 1234567</p>
+            </div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <i class="fa-solid fa-envelope text-blue-600 text-lg mt-1"></i>
+            <div>
+              <h4 class="font-bold text-xs">Email Us</h4>
+              <p class="text-[11px] text-slate-500">support@fixora.pk</p>
+            </div>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm flex items-start gap-4">
+            <i class="fa-solid fa-location-dot text-blue-600 text-lg mt-1"></i>
+            <div>
+              <h4 class="font-bold text-xs">Location</h4>
+              <p class="text-[11px] text-slate-500">Shahrah-e-Faisal, Karachi, Pakistan</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-2 bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+          <form id="contactForm" onsubmit="handleContactSubmit(event)">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+              <div>
+                <label class="block text-xs font-semibold mb-1">Name</label>
+                <input type="text" required class="w-full text-xs p-2 border rounded-lg focus:outline-none focus:border-blue-600">
+              </div>
+              <div>
+                <label class="block text-xs font-semibold mb-1">Email</label>
+                <input type="email" required class="w-full text-xs p-2 border rounded-lg focus:outline-none focus:border-blue-600">
+              </div>
+            </div>
+            <div class="mb-4">
+              <label class="block text-xs font-semibold mb-1">Message</label>
+              <textarea rows="4" required class="w-full text-xs p-2 border rounded-lg focus:outline-none focus:border-blue-600 resize-none"></textarea>
+            </div>
+            <button type="submit" class="bg-[#0A2540] text-white text-xs px-5 py-2.5 rounded-lg hover:bg-blue-900 transition">Send Message</button>
+            <div id="contactSuccessMsg" class="hidden mt-3 p-3 bg-green-50 text-green-700 text-xs rounded-lg">Message sent successfully!</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Firebase Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="index.js"></script>
+  <script src="authentication.js"></script>
+
+</body>
+</html>

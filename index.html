@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixOra - On-Demand Home Services</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800">
+
+  <!-- Navigation Bar -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-house-chimney"></i>
+          <i class="fa-solid fa-wrench tool-icon"></i>
+        </div>
+        <span class="logo-text">Fix<span class="highlight">Ora</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item active">Home</a></li>
+        <li><a href="services.html" class="nav-item">Services</a></li>
+        <li><a href="#how-it-works" class="nav-item">How It Works</a></li>
+        <li><a href="contact.html" class="nav-item">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="location-picker hidden sm:flex items-center gap-1">
+          <i class="fa-solid fa-location-dot loc-icon text-blue-600 text-xs"></i>
+          <select class="text-xs font-bold text-slate-700 bg-transparent outline-none">
+            <option value="karachi" selected>Karachi, PK</option>
+            <option value="lahore">Lahore, PK</option>
+            <option value="islamabad">Islamabad, PK</option>
+          </select>
+        </div>
+        <a href="#" class="btn btn-login">Login</a>
+        <a href="#" class="btn btn-register">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-content">
+        <span class="inline-block bg-blue-100 text-blue-700 text-xs font-semibold px-3 py-1 rounded-full mb-3">FixOra Home Care</span>
+        <h1>
+          Find Expert Services<br>
+          Book in <span class="highlight">Minutes</span>
+        </h1>
+        <p class="subtext">
+          FixOra connects you with top verified service professionals across your city quickly, safely, and affordably.
+        </p>
+
+        <form class="search-form" onsubmit="event.preventDefault();">
+          <div class="field">
+            <i class="fa-solid fa-magnifying-glass text-slate-400"></i>
+            <input type="text" placeholder="e.g. Electrician, Plumbing">
+          </div>
+          <div class="field">
+            <i class="fa-solid fa-location-dot text-slate-400"></i>
+            <input type="text" placeholder="Your City">
+          </div>
+          <button type="submit" class="btn-search">Search</button>
+        </form>
+
+        <div class="trust-list">
+          <div class="trust-item"><i class="fa-solid fa-circle-check green"></i> <span>Verified Staff</span></div>
+          <div class="trust-item"><i class="fa-solid fa-shield-halved yellow"></i> <span>Quality Assured</span></div>
+          <div class="trust-item"><i class="fa-solid fa-bolt yellow"></i> <span>Fast Support</span></div>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=600&auto=format&fit=crop" alt="Hero Technician" class="worker-img shadow-xl" data-image-url="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=600&auto=format&fit=crop">
+      </div>
+    </div>
+  </header>
+
+  <!-- Popular Services Categories Preview -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-end mb-10">
+        <div>
+          <span class="text-blue-600 font-bold text-xs uppercase tracking-wider">What We Offer</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">Popular Service Categories</h2>
+        </div>
+        <a href="services.html" class="text-xs font-bold text-blue-600 hover:underline hidden sm:block">View All Services <i class="fa-solid fa-arrow-right ml-1"></i></a>
+      </div>
+
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+        <a href="services.html" class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-600 hover:shadow-md transition text-center group">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg group-hover:bg-blue-600 group-hover:text-white transition">
+            <i class="fa-solid fa-snowflake"></i>
+          </div>
+          <h4 class="font-bold text-xs text-slate-900">AC Repair</h4>
+          <p class="text-[10px] text-slate-500 mt-1" data-image-url="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?q=80&w=600&auto=format&fit=crop">Servicing & Gas refill</p>
+        </a>
+
+        <a href="services.html" class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-600 hover:shadow-md transition text-center group">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg group-hover:bg-blue-600 group-hover:text-white transition">
+            <i class="fa-solid fa-faucet-drip"></i>
+          </div>
+          <h4 class="font-bold text-xs text-slate-900">Plumbing</h4>
+          <p class="text-[10px] text-slate-500 mt-1" data-image-url="https://images.unsplash.com/photo-1505798577917-a65157d3320a?q=80&w=600&auto=format&fit=crop">Leakages & installation</p>
+        </a>
+
+        <a href="services.html" class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-600 hover:shadow-md transition text-center group">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg group-hover:bg-blue-600 group-hover:text-white transition">
+            <i class="fa-solid fa-bolt"></i>
+          </div>
+          <h4 class="font-bold text-xs text-slate-900">Electrician</h4>
+          <p class="text-[10px] text-slate-500 mt-1" data-image-url="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?q=80&w=600&auto=format&fit=crop">Wiring & appliances</p>
+        </a>
+
+        <a href="services.html" class="p-5 rounded-xl border border-slate-200 bg-slate-50 hover:border-blue-600 hover:shadow-md transition text-center group">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg group-hover:bg-blue-600 group-hover:text-white transition">
+            <i class="fa-solid fa-broom"></i>
+          </div>
+          <h4 class="font-bold text-xs text-slate-900">Home Cleaning</h4>
+          <p class="text-[10px] text-slate-500 mt-1" data-image-url="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=600&auto=format&fit=crop">Deep cleaning & sofas</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- How FixOra Works -->
+  <section id="how-it-works" class="py-16 bg-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-blue-600 font-bold text-xs uppercase tracking-wider">Seamless Process</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">How FixOra Works</h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+        <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg font-bold">1</div>
+          <h4 class="font-bold text-xs text-slate-900">Select Service</h4>
+          <p class="text-xs text-slate-500 mt-1">Choose from our list of expert categories.</p>
+        </div>
+        <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg font-bold">2</div>
+          <h4 class="font-bold text-xs text-slate-900">Choose Schedule</h4>
+          <p class="text-xs text-slate-500 mt-1">Pick a convenient date and time slot.</p>
+        </div>
+        <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg font-bold">3</div>
+          <h4 class="font-bold text-xs text-slate-900">Get Fixed</h4>
+          <p class="text-xs text-slate-500 mt-1">Verified expert arrives and completes the job.</p>
+        </div>
+        <div class="p-5 bg-white border border-slate-200 rounded-xl shadow-sm">
+          <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mx-auto mb-3 text-lg font-bold">4</div>
+          <h4 class="font-bold text-xs text-slate-900">Easy Payment</h4>
+          <p class="text-xs text-slate-500 mt-1">Pay hassle-free after service delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+      <div>
+        <span class="text-blue-600 font-bold text-xs uppercase tracking-wider">Why Choose FixOra</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1 mb-4">Experience Hassle-Free Home Maintenance</h2>
+        <p class="text-xs text-slate-500 mb-6 leading-relaxed">We take the stress out of home repairs. Our platform ensures high standard workmanship backed by dependable customer support and verified local specialists.</p>
+        
+        <div class="space-y-3">
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-500 text-sm mt-0.5"></i>
+            <div>
+              <h5 class="text-xs font-bold">Verified Professionals</h5>
+              <p class="text-[11px] text-slate-500">Rigorous background verification and training records.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-500 text-sm mt-0.5"></i>
+            <div>
+              <h5 class="text-xs font-bold">Upfront Transparent Pricing</h5>
+              <p class="text-[11px] text-slate-500">No hidden charges. Know what you pay before booking.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i class="fa-solid fa-circle-check text-green-500 text-sm mt-0.5"></i>
+            <div>
+              <h5 class="text-xs font-bold">7-Day Service Guarantee</h5>
+              <p class="text-[11px] text-slate-500">Peace of mind with our post-service warranty cover.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=600&auto=format&fit=crop" alt="Why Choose Us" class="rounded-xl shadow-md w-full object-cover h-72" data-image-url="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=600&auto=format&fit=crop">
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-16 bg-slate-50 border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 text-center mb-10">
+      <span class="text-blue-600 font-bold text-xs uppercase tracking-wider">Testimonials</span>
+      <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">What Our Customers Say</h2>
+    </div>
+
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-slate-600 italic mb-4">"FixOra made it so easy to find a reliable electrician in Karachi. The technician arrived on time and fixed the issue quickly!"</p>
+        <h5 class="font-bold text-xs text-slate-900">Ahmed Raza</h5>
+        <p class="text-[10px] text-slate-400">Clifton, Karachi</p>
+      </div>
+
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-slate-600 italic mb-4">"Fantastic AC repair service. Very professional and the pricing was completely transparent. Highly recommended!"</p>
+        <h5 class="font-bold text-xs text-slate-900">Ayesha Khan</h5>
+        <p class="text-[10px] text-slate-400">Gulshan-e-Iqbal, Karachi</p>
+      </div>
+
+      <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm">
+        <div class="flex items-center gap-1 text-amber-500 text-xs mb-3">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="text-xs text-slate-600 italic mb-4">"Booked home cleaning through FixOra and the team did an exceptional job. My house looks brand new."</p>
+        <h5 class="font-bold text-xs text-slate-900">Usman Tariq</h5>
+        <p class="text-[10px] text-slate-400">DHA, Karachi</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0A2540] text-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-400">
+      <p>© 2026 FixOra. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="index.js"></script>
+  <script src="authentication.js"></script>
+</body>
+</html>

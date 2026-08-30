@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixOra - Explore Our Services</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800">
+
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">
+          <i class="fa-solid fa-house-chimney"></i>
+          <i class="fa-solid fa-wrench tool-icon"></i>
+        </div>
+        <span class="logo-text">Fix<span class="highlight">Ora</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-item">Home</a></li>
+        <li><a href="services.html" class="nav-item active">Services</a></li>
+        <li><a href="index.html#how-it-works" class="nav-item">How It Works</a></li>
+        <li><a href="contact.html" class="nav-item">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-login">Login</a>
+        <a href="#" class="btn btn-register">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero / Banner Section -->
+  <section class="bg-[#0A2540] text-white py-14">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <span class="inline-block bg-blue-500/20 text-blue-300 text-xs font-semibold px-3 py-1 rounded-full mb-3">All Services</span>
+      <h1 class="text-3xl sm:text-4xl font-extrabold mb-3">Professional Home Services at Your Doorstep</h1>
+      <p class="text-slate-300 text-sm max-w-2xl mx-auto mb-8">Compare ratings, view transparent pricing, and book verified experts in minutes.</p>
+      
+      <!-- In-Page Quick Search -->
+      <div class="max-w-xl mx-auto bg-white rounded-xl p-2 flex items-center shadow-lg">
+        <i class="fa-solid fa-magnifying-glass text-slate-400 ml-3 text-sm"></i>
+        <input type="text" placeholder="Search services (e.g. AC Repair, Plumbing)..." class="w-full text-xs text-slate-800 px-3 py-2 outline-none">
+        <button class="bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold px-5 py-2.5 rounded-lg transition">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Feature Highlights -->
+  <section class="bg-white border-b border-slate-200 py-6">
+    <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+      <div class="flex items-center justify-center gap-3">
+        <i class="fa-solid fa-user-shield text-blue-600 text-xl"></i>
+        <div class="text-left">
+          <h5 class="text-xs font-bold">100% Verified</h5>
+          <p class="text-[10px] text-slate-500">Background checked experts</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-center gap-3">
+        <i class="fa-solid fa-tag text-blue-600 text-xl"></i>
+        <div class="text-left">
+          <h5 class="text-xs font-bold">Fixed Prices</h5>
+          <p class="text-[10px] text-slate-500">No hidden costs or charges</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-center gap-3">
+        <i class="fa-solid fa-headset text-blue-600 text-xl"></i>
+        <div class="text-left">
+          <h5 class="text-xs font-bold">24/7 Support</h5>
+          <p class="text-[10px] text-slate-500">Dedicated assistance</p>
+        </div>
+      </div>
+      <div class="flex items-center justify-center gap-3">
+        <i class="fa-solid fa-award text-blue-600 text-xl"></i>
+        <div class="text-left">
+          <h5 class="text-xs font-bold">Service Warranty</h5>
+          <p class="text-[10px] text-slate-500">7-day job guarantee</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Category Filter Section -->
+  <section class="pt-10 pb-4">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+      <h2 class="text-xl font-bold text-slate-900 mb-2">Browse by Category</h2>
+      <p class="text-xs text-slate-500 mb-6">Select a category to filter top-rated service professionals</p>
+
+      <div class="flex flex-wrap justify-center gap-2 sm:gap-3" id="categoryButtons">
+        <button data-category="All" class="category-btn active">All Services</button>
+        <button data-category="AC Repair" class="category-btn"><i class="fa-solid fa-snowflake mr-1.5"></i>AC Repair</button>
+        <button data-category="Plumbing" class="category-btn"><i class="fa-solid fa-faucet-drip mr-1.5"></i>Plumbing</button>
+        <button data-category="Electrician" class="category-btn"><i class="fa-solid fa-bolt mr-1.5"></i>Electrician</button>
+        <button data-category="Cleaning" class="category-btn"><i class="fa-solid fa-broom mr-1.5"></i>Cleaning</button>
+        <button data-category="Painting" class="category-btn"><i class="fa-solid fa-paint-roller mr-1.5"></i>Painting</button>
+        <button data-category="Computer Repair" class="category-btn"><i class="fa-solid fa-laptop-medical mr-1.5"></i>Computer Repair</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dynamic Service Grid Section -->
+  <section class="py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div id="providersGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Javascript dynamic cards render yahan hongi -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Steps -->
+  <section class="py-14 bg-white border-t border-slate-200">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl font-bold text-slate-900">How Booking Works</h2>
+        <p class="text-xs text-slate-500 mt-1">Simple 4-step process to get your issues resolved</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-bold">1</div>
+          <h4 class="font-bold text-xs text-slate-900">Choose Service</h4>
+          <p class="text-[11px] text-slate-500 mt-1">Browse categories and pick the service you need.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-bold">2</div>
+          <h4 class="font-bold text-xs text-slate-900">Select Slot</h4>
+          <p class="text-[11px] text-slate-500 mt-1">Choose date and time according to your convenience.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-bold">3</div>
+          <h4 class="font-bold text-xs text-slate-900">Expert Arrives</h4>
+          <p class="text-[11px] text-slate-500 mt-1">Verified technician visits with proper tools.</p>
+        </div>
+        <div class="p-5 rounded-xl bg-slate-50 border border-slate-100">
+          <div class="w-10 h-10 bg-blue-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-sm font-bold">4</div>
+          <h4 class="font-bold text-xs text-slate-900">Pay After Job</h4>
+          <p class="text-[11px] text-slate-500 mt-1">Pay safely via cash or online after satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="py-14 bg-slate-100">
+    <div class="max-w-4xl mx-auto px-4">
+      <div class="text-center mb-10">
+        <h2 class="text-2xl font-bold text-slate-900">Frequently Asked Questions</h2>
+        <p class="text-xs text-slate-500 mt-1">Everything you need to know about our services</p>
+      </div>
+
+      <div class="space-y-4">
+        <div class="bg-white p-4 rounded-xl border border-slate-200">
+          <h4 class="text-xs font-bold text-slate-900 mb-1"><i class="fa-solid fa-circle-question text-blue-600 mr-2"></i>How are FixOra technicians verified?</h4>
+          <p class="text-[11px] text-slate-500 leading-relaxed ml-6">All professionals undergo background checks, CNIC verification, and practical skills assessments before joining our platform.</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl border border-slate-200">
+          <h4 class="text-xs font-bold text-slate-900 mb-1"><i class="fa-solid fa-circle-question text-blue-600 mr-2"></i>What if I am not satisfied with the work?</h4>
+          <p class="text-[11px] text-slate-500 leading-relaxed ml-6">FixOra provides a 7-day service warranty. If you face any issues after job completion, our team will re-inspect and fix it for free.</p>
+        </div>
+        <div class="bg-white p-4 rounded-xl border border-slate-200">
+          <h4 class="text-xs font-bold text-slate-900 mb-1"><i class="fa-solid fa-circle-question text-blue-600 mr-2"></i>Are there any cancellation fees?</h4>
+          <p class="text-[11px] text-slate-500 leading-relaxed ml-6">No, you can cancel your booking for free up to 1 hour before the scheduled arrival time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0A2540] text-slate-300 py-10">
+    <div class="max-w-7xl mx-auto px-4 text-center text-xs text-slate-400">
+      <p>© 2026 FixOra. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Firebase & App Script -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
+  <script src="index.js"></script>
+  <script src="authentication.js"></script>
+</body>
+</html>
